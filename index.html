@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VEKTOR AI — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0b0e17;
+      --card: #131929;
+      --border: #24304d;
+      --text: #e6ecf8;
+      --muted: #98a6c4;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.9rem;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    .meta { color: var(--muted); font-size: 0.88rem; margin-bottom: 24px; }
+    code {
+      background: rgba(56, 189, 248, 0.12);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88rem;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — VEKTOR AI</h1>
+    <p class="meta">Effective Date: November 29, 2026 &middot; Package ID: <code>com.vektorai.player</code></p>
+
+    <p>
+      <strong>VEKTOR AI</strong> is an offline-first Android music player with on-device audio analysis,
+      real-time DSP remixing, and Android Auto support. We collect only the minimum data required to
+      manage your optional account, 7-day trial, and lifetime license.
+    </p>
+
+    <h2>1. Local Audio Files &amp; On-Device AI</h2>
+    <ul>
+      <li>
+        VEKTOR AI requests Android's <code>READ_MEDIA_AUDIO</code> permission solely to scan and play
+        audio files stored locally on your device.
+      </li>
+      <li>
+        All acoustic analysis, 5D Sonic Vector embeddings, procedural drum synthesis, and audio
+        playback happen <strong>100% on your device</strong>. Your music files and listening history
+        are never uploaded to our servers.
+      </li>
+    </ul>
+
+    <h2>2. Account &amp; License Sync (Optional)</h2>
+    <ul>
+      <li>
+        If you choose to create or sign in to a VEKTOR AI account, we collect your
+        <strong>email address</strong> and a unique user identifier (<code>uid</code>) using
+        <strong>Google Firebase Authentication</strong> and store your trial/license status
+        (<code>trial</code>, <code>lifetime_pro</code>, <code>family_vip</code>, or <code>expired</code>)
+        in <strong>Google Cloud Firestore</strong>.
+      </li>
+      <li>
+        Your password is sent directly over HTTPS (TLS) to Google Firebase Authentication and is never
+        stored in plain text on your device or readable by us.
+      </li>
+      <li>
+        We do <strong>not</strong> sell, rent, or share your email address with third-party advertisers
+        or data brokers, and VEKTOR AI contains <strong>no ads or third-party analytics trackers</strong>.
+      </li>
+    </ul>
+
+    <h2>3. Purchases &amp; Promo Codes</h2>
+    <p>
+      One-time lifetime unlocks (<code>vektor_ai_lifetime_unlock</code>) and promo code redemptions
+      are processed exclusively by <strong>Google Play Billing</strong>. We never see or store your
+      credit card, bank, or billing information.
+    </p>
+
+    <h2>4. Data Retention &amp; Account Deletion</h2>
+    <p>
+      You can sign out at any time inside <strong>VEKTOR AI &rarr; System &rarr; Account</strong>.
+      To request permanent deletion of your Firebase Authentication account and Firestore license
+      record, email us at <a href="mailto:support@vektorai.app">support@vektorai.app</a>
+      (replace with your support email before publishing) from your registered email address, and we
+      will delete all associated cloud records within 7 days.
+    </p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      VEKTOR AI is not directed to children under 13 and does not knowingly collect personal
+      information from children under 13.
+    </p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any updates will be posted at this URL
+      with a revised effective date.
+    </p>
+
+    <h2>7. Contact</h2>
+    <p>
+      If you have questions about this Privacy Policy, please contact:
+      <a href="mailto:support@vektorai.app">support@vektorai.app</a>
+    </p>
+  </main>
+</body>
+</html>
